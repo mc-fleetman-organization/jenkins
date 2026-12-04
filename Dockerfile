@@ -1,4 +1,4 @@
-from jenkins/jenkins:2.441-alpine-jdk21
+from jenkins/jenkins:lts-alpine-jdk21
 USER root
 # Pipeline
 
@@ -9,7 +9,7 @@ RUN jenkins-plugin-cli --plugins github:1.34.4 \
                                  ws-cleanup:0.42 \
                                  simple-theme-plugin:103.va_161d09c38c7 \
                                  kubernetes:1.30.10 \
-                                 pipeline-stage-view:2.24 \
+                                 pipeline-stage-view:2.34 \
                                  github-branch-source:1677.v731f745ea_0cf 
 
 # install Maven, Java, Docker

@@ -1,0 +1,208 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.20kB done
+#1 WARN: ConsistentInstructionCasing: Command 'from' should match the case of the command majority (uppercase) (line 1)
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/jenkins/jenkins:2.441-alpine-jdk21
+#2 DONE 0.7s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/5] FROM docker.io/jenkins/jenkins:2.441-alpine-jdk21@sha256:06811ed33790ba19ae54a93379f4ae46d3ff70cdb7270c25fbe38bb72667d331
+#4 CACHED
+
+#5 [2/5] RUN jenkins-plugin-cli --plugins github:1.34.4                                  workflow-aggregator:581.v0c46fa_697ffd                                  ws-cleanup:0.42                                  simple-theme-plugin:103.va_161d09c38c7                                  kubernetes:1.30.10                                  pipeline-stage-view:2.34                                  github-branch-source:1677.v731f745ea_0cf
+#5 6.646 War not found, installing all plugins: /usr/share/java/jenkins.war
+#5 6.716
+#5 6.716 Security warnings:
+#5 6.717 kubernetes (1.30.10): SECURITY-3075-kubernetes Improper masking of credentials https://www.jenkins.io/security/advisory/2023-04-12/#SECURITY-3075
+#5 6.719 github-branch-source (1677.v731f745ea_0cf): SECURITY-3702 Missing permission check allows performing a connection test https://www.jenkins.io/security/advisory/2026-04-29/#SECURITY-3702
+#5 6.719 github-branch-source (1677.v731f745ea_0cf): SECURITY-3808 Missing permission check allows enumerating GitHub Enterprise server URLs https://www.jenkins.io/security/advisory/2026-06-24/#SECURITY-3808
+#5 6.719 workflow-multibranch (841.vec5b_9e1806ec): SECURITY-3729 Exposure of System-scoped credentials https://www.jenkins.io/security/advisory/2026-09-16/#SECURITY-3729
+#5 6.719 github (1.34.4): SECURITY-1849 Non-constant time webhook signature comparison https://www.jenkins.io/security/advisory/2022-07-27/#SECURITY-1849
+#5 6.719 github (1.34.4): SECURITY-3246 Stored XSS vulnerability https://www.jenkins.io/security/advisory/2023-10-25/#SECURITY-3246
+#5 6.719 github (1.34.4): SECURITY-3704 XSS vulnerability https://www.jenkins.io/security/advisory/2026-04-29/#SECURITY-3704
+#5 6.720 pipeline-groovy-lib (798.v5cc688825312): SECURITY-3815 CSRF vulnerability https://www.jenkins.io/security/advisory/2026-09-02/#SECURITY-3815
+#5 6.720 pipeline-groovy-lib (798.v5cc688825312): SECURITY-3796 Path traversal vulnerability https://www.jenkins.io/security/advisory/2026-09-16/#SECURITY-3796
+#5 6.721 workflow-cps (4400.v300cf4f6cef5): SECURITY-4152 Sandbox bypass via interface field initializers https://www.jenkins.io/security/advisory/2026-11-25/#SECURITY-4152
+#5 6.729 Multiple plugin prerequisites not met:
+#5 6.729
+#5 6.729 json-api (20260814-226.v20f9685d642c) requires a greater version of Jenkins (2.492.1) than 2.441,
+#5 6.729
+#5 6.729 pipeline-milestone-step (152.v6e22b_8cfc66c) requires a greater version of Jenkins (2.479.3) than 2.441,
+#5 6.729
+#5 6.729 mina-sshd-api-core (2.20.1-199.v8ce76b_c93542) requires a greater version of Jenkins (2.479.3) than 2.441,
+#5 6.729
+#5 6.729 jakarta-activation-api (2.1.4-1) requires a greater version of Jenkins (2.479.1) than 2.441,
+#5 6.729
+#5 6.729 snakeyaml-api (2.7-152.vc672728cf536) requires a greater version of Jenkins (2.479.3) than 2.441,
+#5 6.729
+#5 6.729 jakarta-xml-bind-api (4.0.9-19.v2b_a_5b_44d9a_1c) requires a greater version of Jenkins (2.479.1) than 2.441,
+#5 6.729
+#5 6.729 gson-api (2.15.0-212.v085f60a_8093b_) requires a greater version of Jenkins (2.492.3) than 2.441,
+#5 6.729
+#5 6.729 commons-text-api (1.15.0-218.va_61573470393) requires a greater version of Jenkins (2.479.3) than 2.441,
+#5 6.729
+#5 6.729 workflow-multibranch (841.vec5b_9e1806ec) requires a greater version of Jenkins (2.504.3) than 2.441,
+#5 6.729
+#5 6.729 joda-time-api (2.15.1-211.ve499f52b_da_33) requires a greater version of Jenkins (2.492.3) than 2.441,
+#5 6.729
+#5 6.729 jackson-annotations2-api (2.23-28.v3db_d0f5f2387) requires a greater version of Jenkins (2.479.1) than 2.441,
+#5 6.729
+#5 6.729 pipeline-stage-tags-metadata (2.2293.v6e7193cec599) requires a greater version of Jenkins (2.504.3) than 2.441,
+#5 6.729
+#5 6.729 javax-activation-api (1.2.0-8) requires a greater version of Jenkins (2.479.1) than 2.441,
+#5 6.729
+#5 6.729 plugin-util-api (6.1192.v30fe6e2837ff) requires a greater version of Jenkins (2.516.3) than 2.441,
+#5 6.729
+#5 6.729 git-client (6.7.1) requires a greater version of Jenkins (2.516.3) than 2.441,
+#5 6.729
+#5 6.729 scm-api (732.v830c71a_cfed3) requires a greater version of Jenkins (2.504.3) than 2.441,
+#5 6.729
+#5 6.729 variant (70.va_d9f17f859e0) requires a greater version of Jenkins (2.479.1) than 2.441,
+#5 6.729
+#5 6.729 snakeyaml-engine-api (3.2-18.v885ed7ff698f) requires a greater version of Jenkins (2.504.1) than 2.441,
+#5 6.729
+#5 6.729 kubernetes-client-api (7.3.1-256.v788a_0b_787114) requires a greater version of Jenkins (2.479.3) than 2.441,
+#5 6.729
+#5 6.729 pipeline-stage-step (345.va_96187909426) requires a greater version of Jenkins (2.479.3) than 2.441,
+#5 6.729
+#5 6.729 font-awesome-api (7.2.0-965.ve3840b_696418) requires a greater version of Jenkins (2.516.3) than 2.441,
+#5 6.729
+#5 6.729 pipeline-model-extensions (2.2293.v6e7193cec599) requires a greater version of Jenkins (2.504.3) than 2.441,
+#5 6.729
+#5 6.729 pipeline-groovy-lib (798.v5cc688825312) requires a greater version of Jenkins (2.504.3) than 2.441,
+#5 6.729
+#5 6.729 workflow-support (1015.v785e5a_b_b_8b_22) requires a greater version of Jenkins (2.504.3) than 2.441,
+#5 6.729
+#5 6.729 mailer (534.v1b_36f5864073) requires a greater version of Jenkins (2.504.3) than 2.441,
+#5 6.729
+#5 6.729 checks-api (422.vc7e8b_51488c6) requires a greater version of Jenkins (2.492.3) than 2.441,
+#5 6.729
+#5 6.729 antisamy-markup-formatter (173.v680e3a_b_69ff3) requires a greater version of Jenkins (2.479.1) than 2.441,
+#5 6.729
+#5 6.729 jackson2-api (2.22.4-449.v4ee9f4ec4123) requires a greater version of Jenkins (2.528.3) than 2.441,
+#5 6.729
+#5 6.729 pipeline-rest-api (2.41) requires a greater version of Jenkins (2.479.1) than 2.441,
+#5 6.729
+#5 6.729 workflow-scm-step (487.v41313a_96b_65d) requires a greater version of Jenkins (2.504.3) than 2.441,
+#5 6.729
+#5 6.729 jakarta-mail-api (2.1.5-1) requires a greater version of Jenkins (2.479.1) than 2.441,
+#5 6.729
+#5 6.729 pipeline-model-api (2.2293.v6e7193cec599) requires a greater version of Jenkins (2.504.3) than 2.441,
+#5 6.729
+#5 6.729 token-macro (477.vd4f0dc3cb_cf1) requires a greater version of Jenkins (2.492.3) than 2.441,
+#5 6.729
+#5 6.729 pipeline-input-step (568.v0c9db_2652741) requires a greater version of Jenkins (2.479.3) than 2.441,
+#5 6.729
+#5 6.729 metrics (4.2.37-494.v06f9a_939d33a_) requires a greater version of Jenkins (2.504.3) than 2.441,
+#5 6.729
+#5 6.729 jquery3-api (3.7.1-619.vdb_10e002501a_) requires a greater version of Jenkins (2.516.3) than 2.441,
+#5 6.729
+#5 6.729 okhttp-api (5.5.0-242.v1482d48d3ea_3) requires a greater version of Jenkins (2.479.1) than 2.441,
+#5 6.729
+#5 6.729 kubernetes-credentials (207.v492f58828b_ed) requires a greater version of Jenkins (2.504.1) than 2.441,
+#5 6.729
+#5 6.729 pipeline-build-step (605.v00486e8f4b_3e) requires a greater version of Jenkins (2.479.3) than 2.441,
+#5 6.729
+#5 6.729 credentials (1496.vf6821f162d4e) requires a greater version of Jenkins (2.528.3) than 2.441,
+#5 6.729
+#5 6.729 mina-sshd-api-common (2.20.1-199.v8ce76b_c93542) requires a greater version of Jenkins (2.479.3) than 2.441,
+#5 6.729
+#5 6.729 pipeline-model-definition (2.2293.v6e7193cec599) requires a greater version of Jenkins (2.504.3) than 2.441,
+#5 6.729
+#5 6.729 jackson3-api (3.3.0-106.v7fce5d2b_e547) requires a greater version of Jenkins (2.528.3) than 2.441,
+#5 6.729
+#5 6.729 asm-api (9.11.1-226.vff833a_e4c58e) requires a greater version of Jenkins (2.492.3) than 2.441,
+#5 6.729
+#5 6.729 caffeine-api (3.3.1-214.v18eb_56b_34920) requires a greater version of Jenkins (2.479.1) than 2.441,
+#5 6.729
+#5 6.729 instance-identity (203.v15e81a_1b_7a_38) requires a greater version of Jenkins (2.479.3) than 2.441,
+#5 6.729
+#5 6.729 workflow-step-api (724.v538c2362b_dfb_) requires a greater version of Jenkins (2.479.3) than 2.441,
+#5 6.729
+#5 6.729 woodstox-core-api (7.3.0-16.v017f30ed004c) requires a greater version of Jenkins (2.479.1) than 2.441,
+#5 6.729
+#5 6.729 plain-credentials (199.v9f8e1f741799) requires a greater version of Jenkins (2.479.3) than 2.441,
+#5 6.729
+#5 6.729 resource-disposer (0.25) requires a greater version of Jenkins (2.479.1) than 2.441,
+#5 6.729
+#5 6.729 bouncycastle-api (2.30.1.87-312.v7904f076cdfd) requires a greater version of Jenkins (2.479.1) than 2.441,
+#5 6.729
+#5 6.729 jaxb (2.3.9-143.v5979df3304e6) requires a greater version of Jenkins (2.479.1) than 2.441,
+#5 6.729
+#5 6.729 git (5.11.0) requires a greater version of Jenkins (2.504.3) than 2.441,
+#5 6.729
+#5 6.729 workflow-durable-task-step (1479.v56e587f413a_7) requires a greater version of Jenkins (2.479.3) than 2.441,
+#5 6.729
+#5 6.729 bootstrap5-api (5.3.8-895.v4d0d8e47fea_d) requires a greater version of Jenkins (2.516.3) than 2.441,
+#5 6.729
+#5 6.729 authentication-tokens (1.144.v5ff4a_5ec5c33) requires a greater version of Jenkins (2.479.3) than 2.441,
+#5 6.729
+#5 6.729 ssh-credentials (372.va_250881b_08cd) requires a greater version of Jenkins (2.479.1) than 2.441,
+#5 6.729
+#5 6.729 cloudbees-folder (6.1107.v31f8955765c8) requires a greater version of Jenkins (2.528.1) than 2.441,
+#5 6.729
+#5 6.729 durable-task (686.v80ff80875b_82) requires a greater version of Jenkins (2.504.3) than 2.441,
+#5 6.729
+#5 6.729 workflow-basic-steps (1098.v808b_fd7f8cf4) requires a greater version of Jenkins (2.504.3) than 2.441,
+#5 6.729
+#5 6.729 github-api (1.330-492.v3941a_032db_2a_) requires a greater version of Jenkins (2.479.3) than 2.441,
+#5 6.729
+#5 6.729 junit (1418.v67a_81935603c) requires a greater version of Jenkins (2.533) than 2.441,
+#5 6.729
+#5 6.729 pipeline-graph-analysis (254.v0f63a_a_447dca_) requires a greater version of Jenkins (2.479.1) than 2.441,
+#5 6.729
+#5 6.729 echarts-api (6.0.0-1247.vf3e35a_c1813f) requires a greater version of Jenkins (2.516.3) than 2.441,
+#5 6.729
+#5 6.729 structs (362.va_b_695ef4fdf9) requires a greater version of Jenkins (2.479.3) than 2.441,
+#5 6.729
+#5 6.729 apache-httpcomponents-client-4-api (4.5.14-269.vfa_2321039a_83) requires a greater version of Jenkins (2.479.1) than 2.441,
+#5 6.729
+#5 6.729 workflow-cps (4400.v300cf4f6cef5) requires a greater version of Jenkins (2.528.3) than 2.441,
+#5 6.729
+#5 6.729 ionicons-api (94.vcc3065403257) requires a greater version of Jenkins (2.504.1) than 2.441,
+#5 6.729
+#5 6.729 display-url-api (2.226.vff1391f4a_9c4) requires a greater version of Jenkins (2.479.3) than 2.441,
+#5 6.729
+#5 6.729 commons-lang3-api (3.21.0-122.v6a_ea_4fd34049) requires a greater version of Jenkins (2.479.3) than 2.441,
+#5 6.729
+#5 6.729 prism-api (1.30.0-717.vb_f8360844b_53) requires a greater version of Jenkins (2.516.3) than 2.441,
+#5 6.729
+#5 6.729 script-security (1436.1438.v3dc5ef7d16f2) requires a greater version of Jenkins (2.479.3) than 2.441,
+#5 6.729
+#5 6.729 json-path-api (3.0.0-236.v4298487c9d01) requires a greater version of Jenkins (2.492.3) than 2.441
+#5 ERROR: process "/bin/sh -c jenkins-plugin-cli --plugins github:1.34.4                                  workflow-aggregator:581.v0c46fa_697ffd                                  ws-cleanup:0.42                                  simple-theme-plugin:103.va_161d09c38c7                                  kubernetes:1.30.10                                  pipeline-stage-view:2.34                                  github-branch-source:1677.v731f745ea_0cf" did not complete successfully: exit code: 1
+------
+ > [2/5] RUN jenkins-plugin-cli --plugins github:1.34.4                                  workflow-aggregator:581.v0c46fa_697ffd                                  ws-cleanup:0.42                                  simple-theme-plugin:103.va_161d09c38c7                                  kubernetes:1.30.10                                  pipeline-stage-view:2.34                                  github-branch-source:1677.v731f745ea_0cf:
+6.729
+6.729 display-url-api (2.226.vff1391f4a_9c4) requires a greater version of Jenkins (2.479.3) than 2.441,
+6.729
+6.729 commons-lang3-api (3.21.0-122.v6a_ea_4fd34049) requires a greater version of Jenkins (2.479.3) than 2.441,
+6.729
+6.729 prism-api (1.30.0-717.vb_f8360844b_53) requires a greater version of Jenkins (2.516.3) than 2.441,
+6.729
+6.729 script-security (1436.1438.v3dc5ef7d16f2) requires a greater version of Jenkins (2.479.3) than 2.441,
+6.729
+6.729 json-path-api (3.0.0-236.v4298487c9d01) requires a greater version of Jenkins (2.492.3) than 2.441
+------
+
+ 1 warning found (use docker --debug to expand):
+ - ConsistentInstructionCasing: Command 'from' should match the case of the command majority (uppercase) (line 1)
+Dockerfile:7
+--------------------
+   6 |     # RUN jenkins-plugin-cli --plugins "workflow-aggregator github ws-cleanup greenballs simple-theme-plugin kubernetes docker-workflow kubernetes-cli github-branch-source"
+   7 | >>> RUN jenkins-plugin-cli --plugins github:1.34.4 \
+   8 | >>>                                  workflow-aggregator:581.v0c46fa_697ffd \
+   9 | >>>                                  ws-cleanup:0.42 \
+  10 | >>>                                  simple-theme-plugin:103.va_161d09c38c7 \
+  11 | >>>                                  kubernetes:1.30.10 \
+  12 | >>>                                  pipeline-stage-view:2.34 \
+  13 | >>>                                  github-branch-source:1677.v731f745ea_0cf
+  14 |
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c jenkins-plugin-cli --plugins github:1.34.4                                  workflow-aggregator:581.v0c46fa_697ffd                                  ws-cleanup:0.42                                  simple-theme-plugin:103.va_161d09c38c7                                  kubernetes:1.30.10                                  pipeline-stage-view:2.34                                  github-branch-source:1677.v731f745ea_0cf" did not complete successfully: exit code: 1
